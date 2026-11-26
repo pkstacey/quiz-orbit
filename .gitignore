@@ -1,0 +1,36 @@
+# Python environment and build files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Platform / editor files
+.DS_Store
+__MACOSX/
+._*
+.vscode/
+.idea/
+
+# Local secrets and class data
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+student-*.csv
+questions.local.json
+private-questions*.json
+questions-private*.json
+
+# Mac local caches
+*.log

@@ -1,0 +1,57 @@
+[
+  {
+    "question": "Which HTTP method is generally used to retrieve a webpage?",
+    "choices": [
+      "GET",
+      "POST",
+      "PATCH",
+      "DELETE"
+    ],
+    "correct": 0,
+    "seconds": 20
+  },
+  {
+    "question": "What does CSS primarily control in a website?",
+    "choices": [
+      "Database queries",
+      "Visual styling",
+      "User authentication",
+      "Server ports"
+    ],
+    "correct": 1,
+    "seconds": 20
+  },
+  {
+    "question": "In Python, which keyword defines a function?",
+    "choices": [
+      "loop",
+      "class",
+      "def",
+      "import"
+    ],
+    "correct": 2,
+    "seconds": 20
+  },
+  {
+    "question": "Which database query returns rows from a table?",
+    "choices": [
+      "DROP",
+      "INSERT",
+      "ALTER",
+      "SELECT"
+    ],
+    "correct": 3,
+    "seconds": 20
+  },
+  {
+    "question": "What is the purpose of a software test?",
+    "choices": [
+      "To find whether expected behaviour holds",
+      "To guarantee zero bugs forever",
+      "To eliminate the need for requirements",
+      "To replace user feedback"
+    ],
+    "correct": 0,
+    "seconds": 20
+  }
+]
